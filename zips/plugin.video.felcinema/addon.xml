@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.felcinema" name="FEL Cinema" version="1.4.0" provider-name="Xavier Reynolds">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Dolby Vision Profile 7 FEL 4K UHD Cinema (1,280 Audited Titles)</summary>
+        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 FEL movie player featuring 1,280 audited UHD Blu-ray FEL titles scraped from Appz4Fun, RESET_9999, Blu-ray.com, CoreELEC, and DigiRaw (through 2026), True Expanded-Brightness FEL &amp; Hidden FEL SteelBook Re-Issues, Boutique UK/EU Imports, madVR HDR brightness sorting, Live Cross-Catalog &amp; BDInfo/dovi_tool Auditor, plus AIOStreams &amp; Direct Debrid (RD/AD/TB/PM) support.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

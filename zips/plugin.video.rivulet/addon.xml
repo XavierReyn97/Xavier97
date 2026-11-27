@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.rivulet" name="Rivulet" version="0.49.0" provider-name="M0RF30">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests" version="2.22.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Rivulet: watch Stremio-protocol catalogs, addons and streams in Kodi</summary>
+    <description lang="en_GB">Rivulet is a Kodi client for the Stremio addon protocol: browse and search catalogs by type, install community Stremio addons from a manifest URL, resolve streams and play them back through an embedded or remote rivulet-engine streaming server, and optionally sync your addon collection with your Stremio account.</description>
+    <disclaimer lang="en_GB">This addon does not host, index or provide any media content. It is a client for third-party Stremio addons that you install yourself.</disclaimer>
+    <news>v0.49.0:
+- New: a &quot;Do not sort&quot; option for the source list keeps the order the add-on gave, so an aggregator such as AIOStreams can put cached sources first.
+- Fix: the streaming server can no longer be crashed by a malformed request. Comes with rivulet-engine v0.33.3, installed automatically.</news>
+    <platform>all</platform>
+    <license>MIT AND GPL-3.0-only</license>
+    <website>https://github.com/rivulet-kodi/plugin.video.rivulet</website>
+    <source>https://github.com/rivulet-kodi/plugin.video.rivulet</source>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+      <screenshot>resources/screenshots/screenshot-01.png</screenshot>
+      <screenshot>resources/screenshots/screenshot-02.png</screenshot>
+      <screenshot>resources/screenshots/screenshot-03.png</screenshot>
+      <screenshot>resources/screenshots/screenshot-04.png</screenshot>
+    </assets>
+  </extension>
+</addon>

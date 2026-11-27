@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.melcinema" name="MEL Cinema" version="1.2.1" provider-name="Xavier Reynolds">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" version="2.25.0"/>
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">Dolby Vision Profile 7 MEL, Bloated MEL &amp; Native 4K UHD Cinema (1,195 Titles)</summary>
+        <description lang="en_GB">Dedicated 4K Dolby Vision Profile 7 MEL movie player with 1,195 audited titles (through Nov 2026): Verified Bloated MEL (~1.6–2.7 Mb/s flat-stream) showcase, Sony SteelBook DV Re-Issues, Boutique UK/EU Imports, DigiRaw Real-or-Fake 4K data, RESET_9999 madVR HDR brightness sorting, Live Cross-Catalog &amp; BDInfo/dovi_tool Auditor, plus AIOStreams &amp; Direct Debrid support.</description>
+        <platform>all</platform>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>
