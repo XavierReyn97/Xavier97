@@ -13,7 +13,9 @@ https://xavierreyn97.github.io/Xavier97/
 
 ## 🏆 Why Nothing Else Comes Close
 
-- **⚡ Instant, Zero-Bloat Speed** — Lightweight, purpose-built architecture with fast cached-first Remux sorting (AIOStreams + direct TorBox / Real-Debrid / AllDebrid / Premiumize). No sluggish multi-layer dependencies or bloated skin overrides.
+- **⚡ Instant, Zero-Bloat Speed + SQLite Stream Cache** — Lightweight architecture with local SQLite stream caching (instant repeat lookups) and fast cached-first 4K Remux sorting across **9 Debrid providers** (Real-Debrid, AllDebrid, Premiumize, TorBox, Debrid-Link, EasyDebrid, OffCloud, PikPak, Debrider).
+- **🔌 Multi-Scraper & Comet/Stremio Ecosystem Support** — Paste any **Comet, MediaFusion, Jackettio, StremThru, Debridio, TorrentsDB, or AIOStreams** manifest URL directly in the **Pro Scrapers & Cache** tab. Pairing with a self-hosted Comet or AIOStreams instance unlocks server-side features like CometNet P2P, Torznab (Prowlarr/Sonarr/Radarr), Multi-IP Proxy, and DMM hashlists.
+- **☁️ Built-in Debrid Cloud Library, Proxy & Privacy Controls** — Scrape your own Real-Debrid cloud downloads directly, filter NSFW/adult streams with the built-in **Adult Content Filter**, route scraper traffic through an optional **HTTP/SOCKS Proxy**, and toggle optional Direct Torrent/P2P magnet links.
 - **🎯 2,690+ Hand-Audited 4K UHD Titles** — Not random scraped lists: **1,280 audited Profile 7 FEL movies**, **1,195 audited Profile 7 MEL & Native 4K movies**, and **216 curated TV series** verified against Appz4Fun, RESET_9999, Blu-ray.com, CoreELEC, and DigiRaw.
 - **🔬 Features You Won't Find Anywhere Else**:
   - **RESET_9999 madVR HDR Brightness Sorting** — sort 4K titles by real measured HDR peak brightness.
@@ -26,7 +28,7 @@ https://xavierreyn97.github.io/Xavier97/
 
 ## 📦 Included Add-ons & Cover Art
 
-### <img src="zips/plugin.video.felcinema/resources/icon.png" width="32" align="absmiddle" alt="FEL Cinema"> FEL Cinema (`v1.4.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.felcinema/resources/icon.png" width="32" align="absmiddle" alt="FEL Cinema"> FEL Cinema (`v1.5.0`) — *by Xavier Reynolds*
 <p>
   <img src="zips/plugin.video.felcinema/resources/fanart.jpg" width="640" alt="FEL Cinema Cover Art">
 </p>
@@ -35,7 +37,7 @@ The definitive **4K Dolby Vision Profile 7 FEL** movie experience: **1,280 audit
 
 ---
 
-### <img src="zips/plugin.video.melcinema/resources/icon.png" width="32" align="absmiddle" alt="MEL Cinema"> MEL Cinema (`v1.2.1`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.melcinema/resources/icon.png" width="32" align="absmiddle" alt="MEL Cinema"> MEL Cinema (`v1.3.0`) — *by Xavier Reynolds*
 <p>
   <img src="zips/plugin.video.melcinema/resources/fanart.jpg" width="640" alt="MEL Cinema Cover Art">
 </p>
@@ -44,7 +46,7 @@ Dedicated **4K Dolby Vision Profile 7 MEL & Native 4K UHD** movie player featuri
 
 ---
 
-### <img src="zips/plugin.video.felmeltv/resources/icon.png" width="32" align="absmiddle" alt="FEL/MEL TV"> FEL/MEL TV (`v1.3.0`) — *by Xavier Reynolds*
+### <img src="zips/plugin.video.felmeltv/resources/icon.png" width="32" align="absmiddle" alt="FEL/MEL TV"> FEL/MEL TV (`v1.4.0`) — *by Xavier Reynolds*
 <p>
   <img src="zips/plugin.video.felmeltv/resources/fanart.jpg" width="640" alt="FEL/MEL TV Cover Art">
 </p>
