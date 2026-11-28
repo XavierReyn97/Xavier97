@@ -3,48 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FEL/MEL &amp; Rivulet Kodi Repository</title>
+  <title>FEL/MEL &amp; Rivulet Kodi Repository — By Xavier Reynolds</title>
   <style>
     :root {
-      --bg: #0b0e14;
-      --card: #141923;
-      --border: #252e40;
-      --text: #e6edf3;
-      --muted: #9aa7b8;
-      --accent: #58a6ff;
-      --badge: #1f2a3d;
+      --bg: #070a10;
+      --card: #111622;
+      --border: #222c42;
+      --text: #eef3f9;
+      --muted: #9aa7bc;
+      --accent: #4da6ff;
+      --accent2: #7ee787;
+      --badge: #1a253a;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: var(--bg);
+      background: radial-gradient(circle at top, #131c31 0%, var(--bg) 52%);
       color: var(--text);
       font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
       line-height: 1.6;
     }
     .wrap {
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
-      padding: 40px 20px 64px;
+      padding: 44px 20px 72px;
     }
-    h1 { margin: 0 0 8px; font-size: 2rem; }
-    .subtitle { color: var(--muted); margin: 0 0 28px; font-size: 1.05rem; }
-    .box {
+    .eyebrow {
+      display: inline-block;
+      background: var(--badge);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 2.3rem;
+      line-height: 1.15;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 26px;
+      font-size: 1.08rem;
+      max-width: 780px;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .stat {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--accent2);
+    }
+    .stat span {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
       padding: 20px 22px;
       margin-bottom: 28px;
     }
     .url-box {
       display: block;
-      background: #090c10;
+      background: #080b11;
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 12px 14px;
       font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
       font-size: 1rem;
-      color: #7ee787;
+      color: var(--accent2);
       margin: 10px 0 14px;
       word-break: break-all;
     }
@@ -57,12 +101,12 @@
     .zip-wrap a {
       display: inline-block;
       background: var(--accent);
-      color: #08111e;
+      color: #06101e;
       font-weight: 700;
       text-decoration: none;
-      padding: 10px 16px;
+      padding: 10px 18px;
       border-radius: 8px;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
     }
     .zip-wrap a:hover { opacity: 0.9; }
     .direct-zips {
@@ -88,7 +132,21 @@
       margin: 0 8px 8px 0;
     }
     .direct-zips a:hover { border-color: var(--accent); }
-    h2 { margin: 34px 0 16px; font-size: 1.4rem; }
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+    .pillar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .pillar strong { display: block; margin-bottom: 6px; font-size: 0.98rem; }
+    .pillar p { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    h2 { margin: 36px 0 16px; font-size: 1.45rem; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
@@ -107,7 +165,7 @@
       aspect-ratio: 16 / 9;
       object-fit: cover;
       display: block;
-      background: #090c10;
+      background: #080b11;
       border-bottom: 1px solid var(--border);
     }
     .card-body {
@@ -126,7 +184,7 @@
       height: 48px;
       border-radius: 10px;
       object-fit: cover;
-      background: #090c10;
+      background: #080b11;
       border: 1px solid var(--border);
       flex-shrink: 0;
     }
@@ -135,7 +193,7 @@
       display: inline-block;
       background: var(--badge);
       color: var(--accent);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       padding: 2px 8px;
       border-radius: 999px;
       margin-top: 2px;
@@ -156,17 +214,25 @@
     ol li { margin-bottom: 6px; }
     ol strong { color: var(--text); }
     code {
-      background: #090c10;
+      background: #080b11;
       padding: 2px 6px;
       border-radius: 4px;
-      color: #e6edf3;
+      color: #eef3f9;
     }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <span class="eyebrow">Engineered by Xavier Reynolds &bull; Zero-Bloat 4K UHD Performance</span>
     <h1>FEL/MEL &amp; Rivulet Kodi Repository</h1>
-    <p class="subtitle">Curated Kodi add-ons for 4K UHD Dolby Vision (Profile 7 FEL &amp; MEL) cinema, TV series, Stremio-protocol streaming, and 4K Remux speed testing.</p>
+    <p class="subtitle">Built from the ground up for speed, precision, and reference-grade 4K UHD Dolby Vision (Profile 7 FEL &amp; MEL) playback — packing audited catalogs, madVR HDR sorting, live BDInfo/dovi_tool auditing, and instant cached-first streaming that no generic Kodi add-on comes close to.</p>
+
+    <div class="stats">
+      <div class="stat"><strong>1,280</strong><span>Audited 4K DV FEL Movies</span></div>
+      <div class="stat"><strong>1,195</strong><span>Audited 4K DV MEL Movies</span></div>
+      <div class="stat"><strong>216</strong><span>Curated 4K DV &amp; B&amp;W TV Shows</span></div>
+      <div class="stat"><strong>Zero Bloat</strong><span>Instant Menus &amp; Cached-First Sort</span></div>
+    </div>
 
     <div class="box">
       <strong>Kodi File Manager Source URL:</strong>
@@ -182,6 +248,26 @@
       </div>
     </div>
 
+    <h2>Why Nothing Else Comes Close</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <strong>Blazing Speed &amp; Zero Bloat</strong>
+        <p>Lightweight architecture with instant menus and cached-first 4K Remux sorting via AIOStreams + direct TorBox, Real-Debrid, AllDebrid, and Premiumize.</p>
+      </div>
+      <div class="pillar">
+        <strong>Reference-Grade Auditing</strong>
+        <p>Live Cross-Catalog &amp; BDInfo/dovi_tool Auditor, RESET_9999 madVR HDR peak-brightness sorting, and DigiRaw Real-or-Fake 4K verification built right in.</p>
+      </div>
+      <div class="pillar">
+        <strong>Exclusive Playback Features</strong>
+        <p>Disney+ style Colour vs. Black &amp; White Versions switcher in FEL/MEL TV, Expanded-Brightness &amp; Hidden FEL SteelBook tracking, and Bloated MEL showcases.</p>
+      </div>
+      <div class="pillar">
+        <strong>4K Remux Speed Diagnostics</strong>
+        <p>Built-in SpeedTest Pro tests single-stream, 4&times; multi-stream, and Real-Debrid CDN throughput with a 4K UHD Remux readiness verdict.</p>
+      </div>
+    </div>
+
     <h2>Included Add-ons</h2>
     <div class="grid">
       <div class="card">
@@ -194,7 +280,7 @@
               <span class="badge">v1.4.0 &bull; 4K DV FEL Movies &bull; By Xavier Reynolds</span>
             </div>
           </div>
-          <p>Dedicated 4K Dolby Vision Profile 7 FEL movie player with 1,280 audited UHD Blu-ray FEL titles, True Expanded-Brightness &amp; Hidden FEL SteelBooks, madVR HDR brightness sorting, live BDInfo/dovi_tool auditor, and AIOStreams / Debrid support.</p>
+          <p>The ultimate 4K Dolby Vision Profile 7 FEL movie player: 1,280 audited UHD Blu-ray FEL titles, True Expanded-Brightness &amp; Hidden FEL SteelBooks, madVR HDR brightness sorting, live BDInfo/dovi_tool auditor, and blazing-fast AIOStreams / Debrid playback.</p>
         </div>
       </div>
 
@@ -208,7 +294,7 @@
               <span class="badge">v1.2.1 &bull; 4K DV MEL Movies &bull; By Xavier Reynolds</span>
             </div>
           </div>
-          <p>Dedicated 4K Dolby Vision Profile 7 MEL &amp; Native 4K UHD movie player with 1,195 audited titles, Verified Bloated MEL showcase, Sony SteelBook DV re-issues, DigiRaw Real-or-Fake 4K data, madVR HDR sorting, and AIOStreams / Debrid support.</p>
+          <p>Dedicated 4K Dolby Vision Profile 7 MEL &amp; Native 4K UHD movie player with 1,195 audited titles, Verified Bloated MEL showcase, Sony SteelBook DV re-issues, DigiRaw Real-or-Fake 4K data, madVR HDR sorting, and instant AIOStreams / Debrid support.</p>
         </div>
       </div>
 
@@ -222,21 +308,7 @@
               <span class="badge">v1.3.0 &bull; 4K DV TV Series &bull; By Xavier Reynolds</span>
             </div>
           </div>
-          <p>4K Dolby Vision FEL &amp; MEL TV series player featuring 216 curated shows (41 4K UHD Discs, 158 4K DV series, and 33 B&amp;W/Hybrid series with a Disney+ style Colour vs. B&amp;W Versions switcher), cached FEL/MEL sorting, and global TV search.</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <img class="cover" src="zips/plugin.video.rivulet/resources/fanart.jpg" alt="Rivulet Cover Art">
-        <div class="card-body">
-          <div class="card-head">
-            <img src="zips/plugin.video.rivulet/resources/icon.png" alt="Rivulet Icon">
-            <div>
-              <div class="card-title">Rivulet</div>
-              <span class="badge">v0.49.0 &bull; Stremio Client</span>
-            </div>
-          </div>
-          <p>Kodi client for the Stremio add-on protocol: browse and search catalogs, install community Stremio add-ons from any manifest URL, play via embedded or remote rivulet-engine, and optionally sync with your Stremio account.</p>
+          <p>4K Dolby Vision FEL &amp; MEL TV series player featuring 216 curated shows (41 4K UHD Discs, 158 4K DV series, and 33 B&amp;W/Hybrid series with a Disney+ style Colour vs. B&amp;W Versions switcher), cached-first FEL/MEL sorting, and global TV search.</p>
         </div>
       </div>
 
@@ -250,7 +322,21 @@
               <span class="badge">v1.0.0 &bull; 4K Remux Utility &bull; By Xavier Reynolds</span>
             </div>
           </div>
-          <p>In-Kodi internet &amp; Real-Debrid CDN speed test measuring Ping, Single-Stream Download (matching Kodi playback), 4&times; Multi-Stream Peak, and Upload with a 4K UHD FEL/MEL Remux readiness verdict.</p>
+          <p>Precision in-Kodi internet &amp; Real-Debrid CDN speed test measuring Ping, Single-Stream Download (matching Kodi playback), 4&times; Multi-Stream Peak, and Upload with a 4K UHD FEL/MEL Remux readiness verdict.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="cover" src="zips/plugin.video.rivulet/resources/fanart.jpg" alt="Rivulet Cover Art">
+        <div class="card-body">
+          <div class="card-head">
+            <img src="zips/plugin.video.rivulet/resources/icon.png" alt="Rivulet Icon">
+            <div>
+              <div class="card-title">Rivulet</div>
+              <span class="badge">v0.49.0 &bull; Stremio Client &bull; By M0RF30</span>
+            </div>
+          </div>
+          <p>High-speed Kodi client for the Stremio add-on protocol: browse and search catalogs, install community Stremio add-ons from any manifest URL, play via embedded or remote rivulet-engine, and optionally sync with your Stremio account.</p>
         </div>
       </div>
     </div>
@@ -269,8 +355,8 @@
         <li>Open <strong>Kodi</strong> &rarr; <strong>Settings</strong> &rarr; <strong>System</strong> &rarr; <strong>Add-ons</strong> &rarr; enable <strong>Unknown sources</strong>.</li>
         <li>Go to <strong>Settings</strong> &rarr; <strong>File Manager</strong> &rarr; <strong>Add source</strong>.</li>
         <li>Enter <code>https://xavierreyn97.github.io/Xavier97/</code> and name it <strong>FEL-MEL</strong>.</li>
-        <li>Go to <strong>Add-ons</strong> &rarr; <strong>Install from zip file</strong> &rarr; <strong>FEL-MEL</strong> &rarr; select <code>repository.felmel-1.0.0.zip</code>.</li>
-        <li>Go to <strong>Install from repository</strong> &rarr; <strong>FEL/MEL &amp; Rivulet Repository</strong> and install the add-ons you want.</li>
+        <li>Go to <strong>Add-ons</strong> &rarr; <strong>Install from zip file</strong> &rarr; <strong>FEL-MEL</strong> &rarr; select <code>repository.felmel-1.0.0.zip</code> (or any individual zip directly).</li>
+        <li>Go to <strong>Install from repository</strong> &rarr; <strong>FEL/MEL &amp; Rivulet Repository</strong> to install or auto-update all add-ons.</li>
       </ol>
     </div>
   </div>
