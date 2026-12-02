@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="repository.felmel" name="FEL/MEL &amp; Rivulet Repository" version="1.0.0" provider-name="Xavier Reynolds">
+<addon id="repository.felmel" name="FEL/MEL Kodi Repository" version="1.0.1" provider-name="Xavier Reynolds">
     <requires>
         <import addon="xbmc.addon" version="12.0.0"/>
     </requires>
-    <extension point="xbmc.addon.repository" name="FEL/MEL &amp; Rivulet Repository">
+    <extension point="xbmc.addon.repository" name="FEL/MEL Kodi Repository">
         <dir>
-            <info compressed="false">https://xavierreyn97.github.io/Xavier97/zips/addons.xml</info>
-            <checksum>https://xavierreyn97.github.io/Xavier97/zips/addons.xml.md5</checksum>
-            <datadir zip="true">https://xavierreyn97.github.io/Xavier97/zips/</datadir>
+            <info compressed="false">https://xavierreyn97.github.io/xavierreyn/zips/addons.xml</info>
+            <checksum>https://xavierreyn97.github.io/xavierreyn/zips/addons.xml.md5</checksum>
+            <datadir zip="true">https://xavierreyn97.github.io/xavierreyn/zips/</datadir>
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV, Rivulet &amp; SpeedTest Pro</summary>
-        <description lang="en_GB">Shareable Kodi repository hosting FEL Cinema, MEL Cinema, FEL/MEL TV, Rivulet, and SpeedTest Pro.</description>
+        <summary lang="en_GB">FEL Cinema, MEL Cinema, FEL/MEL TV &amp; SpeedTest Pro — by Xavier Reynolds</summary>
+        <description lang="en_GB">Official Kodi repository by Xavier Reynolds hosting FEL Cinema, MEL Cinema, FEL/MEL TV, and SpeedTest Pro.</description>
         <platform>all</platform>
     </extension>
 </addon>
